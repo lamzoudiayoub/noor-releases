@@ -1,0 +1,151 @@
+{
+  "versionCode": 38,
+  "versionName": "1.29.0",
+  "level": "minor",
+  "minSdk": 23,
+  "notes": {
+    "ar": "أندرويد أوتو بواجهة جديدة: الرئيسية والسور والقرّاء والإذاعات، مع الصلاة القادمة وسورة الوقت\nفي السيارة: الآية السابقة والتالية، تكرار السورة، مؤقّت النوم، والآية بخط المصحف أوضح وتتبدّل مع صوت القارئ\nإشعارات السيارة تظهر كاملة\nنور يتبع عنوان الموقع الجديد تلقائياً",
+    "en": "A new Android Auto: Home, Surahs, Reciters and Radios, with the next prayer and the surah of the moment\nIn the car: previous/next ayah, repeat surah, sleep timer, and a sharper ayah in the Mushaf script that turns with the reciter's voice\nCar notifications now show in full\nNoor follows the website's new address by itself",
+    "fr": "Un nouvel Android Auto : Accueil, Sourates, Récitateurs et Radios, avec la prochaine prière et la sourate du moment\nEn voiture : verset précédent/suivant, répétition de la sourate, minuterie, et un verset plus net en écriture du Mushaf qui suit la voix du récitant\nLes notifications de la voiture s'affichent en entier\nNoor suit tout seul la nouvelle adresse du site"
+  },
+  "notesVersion": "1.29.0",
+  "history": [
+    {
+      "version": "1.28.0",
+      "notes": {
+        "ar": "المشغّل يتبع إصبعك عند فتحه وإغلاقه، بحركة أنعم وأسرع\nأزرار المشغّل تظهر صفاً بعد صف عند فتحه",
+        "en": "The player follows your finger as you open and close it, smoother and faster\nThe player's controls come in one row after another as it opens",
+        "fr": "Le lecteur suit votre doigt à l'ouverture et à la fermeture, plus fluide et plus rapide\nLes commandes du lecteur apparaissent rangée après rangée à l'ouverture"
+      }
+    },
+    {
+      "version": "1.27.1",
+      "notes": {
+        "ar": "إصلاح أرقام التاريخ بخط التحية العثماني، والأرقام تتبع اختيارك في الإعدادات",
+        "en": "Fixed the date's digits in the Uthmani greeting script; they now follow your Numerals setting",
+        "fr": "Chiffres de la date corrigés dans l'écriture uthmani ; ils suivent votre réglage des chiffres"
+      }
+    },
+    {
+      "version": "1.27.0",
+      "notes": {
+        "ar": "انتقالات أنعم بين الشاشات وفتح بطاقات الرئيسية بحركة سلسة\nتمرير أسلس في التطبيق كله وإصلاح صور بطاقات «استكشف»\nدرج «رُكني» بخط التحية وضبابية عند حافتيه ولسان بلون التطبيق\n«مقترحات لك» تمتد إلى حافتي الشاشة مع حركة عند وصول المقترحات\nالسبحة: إصلاح تداخل الحبات عند العدّ السريع، دوران أنعم، وأخفّ على الجهاز",
+        "en": "Smoother screen transitions, with Home cards opening into their section\nSmoother scrolling across the app, and Explore photos that always show\nThe «My corner» drawer in the greeting script, with blurred edges and a tab in the app's colour\n«For you» runs to the screen edges, with motion as suggestions arrive\nMisbaha: no more overlapping beads when counting fast, smoother spin, lighter on the phone",
+        "fr": "Transitions plus fluides entre les écrans, les cartes de l'accueil s'ouvrent sur leur section\nDéfilement plus fluide dans toute l'app, et les photos d'Explorer s'affichent toujours\nLe tiroir «Mon coin» dans l'écriture de la salutation, bords flous et onglet à la couleur de l'app\n«Pour vous» s'étend jusqu'aux bords de l'écran, avec une animation à l'arrivée des suggestions\nMisbaha : plus de grains superposés en comptant vite, rotation plus douce, plus légère pour le téléphone"
+      }
+    },
+    {
+      "version": "1.26.0",
+      "notes": {
+        "ar": "حركة جديدة لإطارات التلاوة على طريقة قناة المجد: تظهر الأجزاء تباعاً، ولمعان على الإطار والسورة، وذرات نور تتصاعد\nقوالب جديدة لتلاوات الفيديو ولمشاركة الآيات وخلفيات متحركة تصل من نور مباشرة دون تحديث التطبيق",
+        "en": "New al-Majd-style motion on the recitation frames: parts arrive in turn, light runs along the frame and the surah, motes of light drift up\nNew video recitation frames, share-ayah templates and moving backgrounds now arrive from Noor without an app update",
+        "fr": "Nouvelle animation des cadres de récitation façon al-Majd : les éléments arrivent tour à tour, la lumière parcourt le cadre et la sourate, des particules lumineuses montent\nLes nouveaux cadres de récitation vidéo, modèles de partage de versets et arrière-plans animés arrivent désormais de Noor sans mise à jour"
+      }
+    },
+    {
+      "version": "1.25.0",
+      "notes": {
+        "ar": "قوالب كلاسيكية جديدة للتلاوة بالفيديو على طراز قناة المجد: دائرة، موجة، رقّ، راية، بحركة هادئة\nعلامات نهاية الآية تُرسم دائمًا بخط المصحف الذي اخترته",
+        "en": "New classic video recitation templates after al-Majd's frames: circle, wave, parchment and banner, gently animated\nAyah-end markers are always drawn in the Mushaf font you chose",
+        "fr": "Nouveaux modèles classiques pour la récitation vidéo, d'après les cadres d'al-Majd : cercle, vague, parchemin et bannière, animés en douceur\nLes marqueurs de fin de verset sont toujours dessinés dans la police du Mushaf choisie"
+      }
+    },
+    {
+      "version": "1.24.0",
+      "notes": {
+        "ar": "مختارات المجد: تلاوات قناة المجد المختارة بالفيديو، مع «استمع في نور» لتسجيل القارئ نفسه\nقناة التلاوات صارت 56 سورة بأصوات 43 قارئًا\nالآيات المتشابهة مع ضبط يفرّق بين مواضعها (موسوعة قرآنبيديا)",
+        "en": "Al-Majd selections: al-Majd channel's chosen recitations on video, with «Listen in Noor» for the reciter's own recording\nThe recitations channel now has 56 surahs read by 43 reciters\nSimilar ayahs now come with a note telling their places apart (Quranpedia)",
+        "fr": "Sélections d'al-Majd : les récitations choisies de la chaîne al-Majd en vidéo, avec « Écouter dans Noor » pour l'enregistrement du récitant\nLa chaîne des récitations compte désormais 56 sourates lues par 43 récitants\nLes versets semblables ont désormais une note pour distinguer leurs passages (Quranpedia)"
+      }
+    },
+    {
+      "version": "1.23.0",
+      "notes": {
+        "ar": "قناة «تلاوات مختارة»: ٣٠ سورة كاملة بأصوات قرّاء مختارين تتتابع تلقائياً\nتدبّر: مقاطع قصيرة مع مشاركة الآية كبطاقة أو فيديو\nآيات مشابهة تظهر عند الضغط على الآية في المصحف\nالبحث الصوتي في المصحف والبحث\nتقليب صفحات المصحف أفقياً أو عمودياً\nألوان التجويد على صفحة المصحف المطبوعة مع خيار إيقافها\nتكبير حجم الخط بإصبعين داخل الصفحة\nالمساجد القريبة من خرائط جوجل تظهر على الخريطة، واقتراح مسجد في طريقك على أندرويد أوتو\nأزرار زجاجية على الخرائط وقائمة شريط التبويب أخف، وخرز المسبحة أنعم",
+        "en": "\"Selected recitations\" channel: 30 whole surahs read by chosen reciters, one after another\nTadabbur: short clips, with the ayah shared as a card or a video\nSimilar ayahs when you tap an ayah in the Mushaf\nVoice search in the Mushaf and in every search\nTurn the Mushaf pages sideways or up and down\nTajweed colours on the printed Mushaf page, with a switch to turn them off\nPinch to make the text bigger inside the page\nNearby mosques from Google Maps now drawn on the map, and a mosque on your way in Android Auto\nGlass buttons on the maps, a lighter tab bar menu and a smoother misbaha",
+        "fr": "Chaîne « Récitations choisies » : 30 sourates entières par des récitateurs choisis, l'une après l'autre\nTadabbur : de courts extraits, avec le verset partagé en carte ou en vidéo\nVersets similaires en touchant un verset dans le Mushaf\nRecherche vocale dans le Mushaf et partout\nTourner les pages du Mushaf de côté ou de haut en bas\nCouleurs du tajwid sur la page imprimée du Mushaf, désactivables\nPincer pour agrandir le texte dans la page\nMosquées proches de Google Maps sur la carte, et une mosquée sur votre route dans Android Auto\nBoutons en verre sur les cartes, menu de la barre plus léger et misbaha plus fluide"
+      }
+    },
+    {
+      "version": "1.22.0",
+      "notes": {
+        "ar": "الحفظ: التسميع بالصوت، المكرر، خطة الحفظ، المراجعة والمتشابهات وتقدمك\nمسبحة خشب الزيتون الجديدة بحركة حقيقية للخرز\nألوان التجويد في المصحف\nرواة متعددون لقصص الأنبياء\nمشاهد طبيعية جديدة في التلاوة المرئية والواحة\nتنبيه الإقامة، مقترحات لك، مهام أسبوعية، وتكبير الصفحة بإصبعين\nالمساجد القريبة أكثر اكتمالاً",
+        "en": "Hifz: recite by voice, repeater, memorisation plan, review, similar ayahs and your progress\nNew olive-wood misbaha with real bead physics\nTajweed colours in the Mushaf\nSeveral narrators for the prophets' stories\nNew nature scenes in the video recitation and the Oasis\nIqama alert, suggestions for you, weekly tasks, pinch to zoom\nMore complete nearby mosques",
+        "fr": "Hifz : récitation à voix haute, répétiteur, plan de mémorisation, révision, versets similaires et progrès\nNouveau misbaha en bois d'olivier avec une vraie physique des perles\nCouleurs du tajwid dans le Mushaf\nPlusieurs narrateurs pour les histoires des prophètes\nNouvelles scènes de nature dans la récitation vidéo et l'Oasis\nAlerte de l'iqama, suggestions pour vous, tâches hebdomadaires, zoom à deux doigts\nMosquées proches plus complètes"
+      }
+    },
+    {
+      "version": "1.21.0",
+      "notes": {
+        "ar": "سماء جديدة لكل وقت صلاة خلف بطاقة الصلاة القادمة وشاشة الأذان\nواجهة جديدة للصفحة الرئيسية على التلفاز: مواقيت الصلاة بجانب الأقسام\nعلى التلفاز: بطاقات صلبة بزوايا ناعمة، وخطك المختار في الرئيسية والعناوين\nعلى التلفاز: التلاوة الافتراضية ووضع رمضان والاستخدام بدون إنترنت\nدليل القبلة فوق البوصلة، وقائمة التلاوة في الاستماع السريع\nتبدأ السورة من البسملة إذا لم تستمع منها إلا قليلًا",
+        "en": "A new sky for each prayer time behind the next-prayer card and the adhan screen\nA new TV Home: prayer times beside the sections\nOn TV: solid cards with smooth corners, and your chosen script on Home and titles\nOn TV: default tilawah, Ramadan mode and offline use\nQibla guide above the dial, and the recitation menu in Quick play\nA surah you barely started now begins again from the basmala",
+        "fr": "Un nouveau ciel pour chaque prière derrière la carte de la prochaine prière et l'écran de l'adhan\nUn nouvel accueil sur la TV : les horaires de prière à côté des rubriques\nSur la TV : cartes pleines aux coins doux, et votre écriture sur l'accueil et les titres\nSur la TV : tilawa par défaut, mode Ramadan et utilisation hors ligne\nGuide de la qibla au-dessus du cadran, et menu de récitation dans l'écoute rapide\nUne sourate à peine commencée reprend depuis la basmala"
+      }
+    },
+    {
+      "version": "1.20.0",
+      "notes": {
+        "ar": "صور حقيقية لمسجد الكتبية في بطاقات أوقات الصلاة بالمغرب\nبطاقة التاريخ في الرئيسية: نصفها للتاريخ (يفتح التقويم) ونصفها لأذكار الوقت الحالي حسب الصلاة\nانتقال سلس من شاشة البداية إلى التطبيق\nنصوص البطاقات أوضح مع كل خط\nحقوق الصور كلها في الإعدادات ← المصادر\nأدوات «ركني» ومكتبة الكتب والكتب الصوتية",
+        "en": "Real photos of the Koutoubia mosque on the prayer-time cards in Morocco\nHome's date card: one half for the date (opens the calendar), the other for the adhkar of this moment, by the prayer times\nA smooth transition from the splash screen into the app\nCard labels easier to read in every script\nAll photo credits are now in Settings → Sources\n\"My corner\" tools and a library of books and audio books",
+        "fr": "Vraies photos de la mosquée Koutoubia sur les cartes des heures de prière au Maroc\nCarte de la date sur l'accueil : une moitié pour la date (ouvre le calendrier), l'autre pour les adhkar du moment, selon les prières\nUne transition fluide de l'écran de démarrage vers l'application\nTextes des cartes plus lisibles avec chaque écriture\nTous les crédits photo sont maintenant dans Réglages → Sources\nOutils « Mon coin » et bibliothèque de livres et livres audio"
+      }
+    },
+    {
+      "version": "1.19.0",
+      "notes": {
+        "ar": "شاشة بداية جديدة وخطوات إعداد عند أول تشغيل: اللغة، ما يحتاجه نور ولماذا، الإشعارات، مكانك، وطريقة حساب المواقيت\nشريط تقدم بدل الدائرة في بطاقة الصلاة القادمة، وأيقونة صغيرة لكل صلاة\nإصلاح: المدينة التي تكتبها تُحدَّد الآن بموقعها الصحيح، فتصبح المواقيت دون اتصال دقيقة",
+        "en": "A new start screen and first-run setup: language, what Noor needs and why, notifications, your place and how the times are calculated\nA progress bar instead of the ring on the next-prayer card, and a small icon for each prayer\nFix: a city you type is now placed at its real location, so offline times are accurate",
+        "fr": "Nouvel écran de démarrage et configuration au premier lancement : langue, ce dont Noor a besoin et pourquoi, notifications, votre lieu et le calcul des horaires\nUne barre de progression à la place de l'anneau sur la carte de la prochaine prière, et une petite icône pour chaque prière\nCorrectif : une ville saisie est maintenant placée à sa vraie position, pour des horaires hors ligne exacts"
+      }
+    },
+    {
+      "version": "1.18.0",
+      "notes": {
+        "ar": "الأذان بملء الشاشة عند دخول الوقت، حتى على شاشة القفل: اسحب لإيقافه أو اقرأ دعاء ما بعد الأذان\nزر الصوت يوقف الأذان بهدوء، كما يُسكت رنين الهاتف\nصورة لكل وقت صلاة خلف بطاقة الصلاة القادمة",
+        "en": "Full-screen adhan at prayer time, even on the lock screen: slide to stop it or read the supplication after the adhan\nA volume key stops the adhan gently, like silencing a ringing phone\nA picture for each prayer time behind the next-prayer card",
+        "fr": "Adhan en plein écran à l'heure de la prière, même sur l'écran verrouillé : glissez pour l'arrêter ou lisez l'invocation après l'adhan\nUn bouton de volume arrête l'adhan en douceur, comme pour faire taire une sonnerie\nUne image pour chaque heure de prière derrière la carte de la prochaine prière"
+      }
+    },
+    {
+      "version": "1.17.0",
+      "notes": {
+        "ar": "التطبيق أخف بكثير على الهاتف: أقل حرارة وأقل استهلاكًا للبطارية أثناء الاستماع\nبطاقة الآية التي تُتلى الآن بزجاج ضبابي أوضح، وصلبة في الوضع الخفيف\nالبوصلة في الرئيسية تعمل فقط حين تكون ظاهرة",
+        "en": "The app is much lighter on your phone: it runs cooler and uses less battery while you listen\nThe card of the ayah being recited is clearer frosted glass, and solid in Lite mode\nThe compass on Home only runs while you can see it",
+        "fr": "L'application est bien plus légère : le téléphone chauffe moins et la batterie dure plus pendant l'écoute\nLa carte du verset récité est en verre dépoli plus net, et pleine en mode léger\nLa boussole de l'accueil ne tourne que lorsqu'elle est visible"
+      }
+    },
+    {
+      "version": "1.16.0",
+      "notes": {
+        "ar": "مع عرض الآيات يصغر الغلاف بحركة سلسة ليصبح صورة صغيرة أمام اسم السورة والقارئ\nزرّا المفضلة والمزيد في الصف السفلي، والقائمة بزجاج سائل حقيقي\nبطاقة الآية التي تُتلى الآن بزجاج سائل مع ضبابية\nوضع التركيز صار اسمه «الواحة»",
+        "en": "With the ayahs shown, the cover shrinks smoothly into a small picture in front of the surah and reciter names\nFavourite and More are in the bottom row, and the menu is real Liquid Glass\nThe card of the ayah being recited is Liquid Glass with blur\nConcentration mode is now called Oasis",
+        "fr": "Avec les versets affichés, la pochette se réduit en douceur en une petite image devant les noms de la sourate et du récitant\nFavori et Plus sont dans la rangée du bas, et le menu est en vrai Liquid Glass\nLa carte du verset récité est en Liquid Glass avec flou\nLe mode concentration s'appelle désormais Oasis"
+      }
+    },
+    {
+      "version": "1.15.0",
+      "notes": {
+        "ar": "قائمة المشغّل تتبع اتجاه العربية، تنفتح من زرّها بحركة سلسة وبزجاج سائل\nشريط الحروف في صفحة القرّاء بزجاج سائل مثل الشريط العلوي",
+        "en": "The player menu follows Arabic's direction, opens out of its button with a smooth motion, in Liquid Glass\nThe letter bar on the reciters page is Liquid Glass like the top bar",
+        "fr": "Le menu du lecteur suit le sens de l'arabe, s'ouvre depuis son bouton avec un mouvement fluide, en Liquid Glass\nLa barre des lettres de la page des récitants est en Liquid Glass comme la barre du haut"
+      }
+    }
+  ],
+  "apks": {
+    "universal": {
+      "url": "https://github.com/lamzoudiayoub/noor-releases/releases/download/v1.29.0/noor-1.29.0.apk",
+      "size": 51080455,
+      "sha256": "71bc2f1c1347d5c81058f294183e8bb6c8fd4eff2115b62a0d91d0067fb19001"
+    },
+    "arm64-v8a": {
+      "url": "https://github.com/lamzoudiayoub/noor-releases/releases/download/v1.29.0/noor-1.29.0.apk",
+      "size": 51080455,
+      "sha256": "71bc2f1c1347d5c81058f294183e8bb6c8fd4eff2115b62a0d91d0067fb19001"
+    },
+    "armeabi-v7a": {
+      "url": "https://github.com/lamzoudiayoub/noor-releases/releases/download/v1.29.0/noor-1.29.0.apk",
+      "size": 51080455,
+      "sha256": "71bc2f1c1347d5c81058f294183e8bb6c8fd4eff2115b62a0d91d0067fb19001"
+    }
+  }
+}
