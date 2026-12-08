@@ -1,15 +1,23 @@
 {
-  "versionCode": 38,
-  "versionName": "1.29.0",
+  "versionCode": 39,
+  "versionName": "1.30.0",
   "level": "minor",
   "minSdk": 23,
   "notes": {
-    "ar": "أندرويد أوتو بواجهة جديدة: الرئيسية والسور والقرّاء والإذاعات، مع الصلاة القادمة وسورة الوقت\nفي السيارة: الآية السابقة والتالية، تكرار السورة، مؤقّت النوم، والآية بخط المصحف أوضح وتتبدّل مع صوت القارئ\nإشعارات السيارة تظهر كاملة\nنور يتبع عنوان الموقع الجديد تلقائياً",
-    "en": "A new Android Auto: Home, Surahs, Reciters and Radios, with the next prayer and the surah of the moment\nIn the car: previous/next ayah, repeat surah, sleep timer, and a sharper ayah in the Mushaf script that turns with the reciter's voice\nCar notifications now show in full\nNoor follows the website's new address by itself",
-    "fr": "Un nouvel Android Auto : Accueil, Sourates, Récitateurs et Radios, avec la prochaine prière et la sourate du moment\nEn voiture : verset précédent/suivant, répétition de la sourate, minuterie, et un verset plus net en écriture du Mushaf qui suit la voix du récitant\nLes notifications de la voiture s'affichent en entier\nNoor suit tout seul la nouvelle adresse du site"
+    "ar": "مسبحة المجرّة: كواكب وأقمار ومذنّبات وسُدُم ونجوم كبيرة داخل الخرز\nمقترحات مبنية على ما تستمع إليه في الرئيسية، وكل بطاقة تذكر سببها\nتمرير أخفّ في كل الشاشات وشريط تنقّل يفتح بسلاسة\nالإذاعات مقسّمة إلى أقسام حسب نوعها\nالموسوعات في المكتبة: أمهات الكتب حسب الموضوع\nأرسل ملاحظتك من الإعدادات أو بهزّ الهاتف\nتغيير التلاوة يكمل من الآية نفسها\nدليل ألوان التجويد بأمثلة من كامل المصحف\nبطاقات المحتوى اليومي بحجم ثابت، وطريقة الحساب التلقائية تُظهر اسم الجهة",
+    "en": "Galaxy misbaha: planets, moons, comets, nebulae and big stars inside the beads\nHome suggestions built from what you listen to, each card saying why\nLighter scrolling on every screen and a tab bar that opens smoothly\nRadios sorted into sections by what they broadcast\nEncyclopedias in the Library: the classical books by topic\nSend a note from Settings or by shaking the phone\nChanging recitation carries on from the same ayah\nTajweed colour guide with examples from the whole Mushaf\nDaily cards of one fixed size, and the automatic prayer method shows its authority",
+    "fr": "Misbaha galaxie : planètes, lunes, comètes, nébuleuses et grandes étoiles dans les perles\nSuggestions de l’accueil tirées de vos écoutes, chaque carte dit pourquoi\nDéfilement plus léger sur tous les écrans et barre d’onglets qui s’ouvre en douceur\nRadios classées par sections selon ce qu’elles diffusent\nEncyclopédies dans la Bibliothèque : les livres classiques par thème\nEnvoyez une remarque depuis les Réglages ou en secouant le téléphone\nChanger de récitation reprend au même verset\nGuide des couleurs du tajwid avec des exemples de tout le Mushaf\nCartes du jour de taille fixe, et la méthode de calcul automatique indique son autorité"
   },
-  "notesVersion": "1.29.0",
+  "notesVersion": "1.30.0",
   "history": [
+    {
+      "version": "1.29.0",
+      "notes": {
+        "ar": "أندرويد أوتو بواجهة جديدة: الرئيسية والسور والقرّاء والإذاعات، مع الصلاة القادمة وسورة الوقت\nفي السيارة: الآية السابقة والتالية، تكرار السورة، مؤقّت النوم، والآية بخط المصحف أوضح وتتبدّل مع صوت القارئ\nإشعارات السيارة تظهر كاملة\nنور يتبع عنوان الموقع الجديد تلقائياً",
+        "en": "A new Android Auto: Home, Surahs, Reciters and Radios, with the next prayer and the surah of the moment\nIn the car: previous/next ayah, repeat surah, sleep timer, and a sharper ayah in the Mushaf script that turns with the reciter's voice\nCar notifications now show in full\nNoor follows the website's new address by itself",
+        "fr": "Un nouvel Android Auto : Accueil, Sourates, Récitateurs et Radios, avec la prochaine prière et la sourate du moment\nEn voiture : verset précédent/suivant, répétition de la sourate, minuterie, et un verset plus net en écriture du Mushaf qui suit la voix du récitant\nLes notifications de la voiture s'affichent en entier\nNoor suit tout seul la nouvelle adresse du site"
+      }
+    },
     {
       "version": "1.28.0",
       "notes": {
@@ -121,31 +129,23 @@
         "en": "With the ayahs shown, the cover shrinks smoothly into a small picture in front of the surah and reciter names\nFavourite and More are in the bottom row, and the menu is real Liquid Glass\nThe card of the ayah being recited is Liquid Glass with blur\nConcentration mode is now called Oasis",
         "fr": "Avec les versets affichés, la pochette se réduit en douceur en une petite image devant les noms de la sourate et du récitant\nFavori et Plus sont dans la rangée du bas, et le menu est en vrai Liquid Glass\nLa carte du verset récité est en Liquid Glass avec flou\nLe mode concentration s'appelle désormais Oasis"
       }
-    },
-    {
-      "version": "1.15.0",
-      "notes": {
-        "ar": "قائمة المشغّل تتبع اتجاه العربية، تنفتح من زرّها بحركة سلسة وبزجاج سائل\nشريط الحروف في صفحة القرّاء بزجاج سائل مثل الشريط العلوي",
-        "en": "The player menu follows Arabic's direction, opens out of its button with a smooth motion, in Liquid Glass\nThe letter bar on the reciters page is Liquid Glass like the top bar",
-        "fr": "Le menu du lecteur suit le sens de l'arabe, s'ouvre depuis son bouton avec un mouvement fluide, en Liquid Glass\nLa barre des lettres de la page des récitants est en Liquid Glass comme la barre du haut"
-      }
     }
   ],
   "apks": {
     "universal": {
-      "url": "https://github.com/lamzoudiayoub/noor-releases/releases/download/v1.29.0/noor-1.29.0.apk",
-      "size": 51080455,
-      "sha256": "71bc2f1c1347d5c81058f294183e8bb6c8fd4eff2115b62a0d91d0067fb19001"
+      "url": "https://github.com/lamzoudiayoub/noor-releases/releases/download/v1.30.0/noor-1.30.0.apk",
+      "size": 52851070,
+      "sha256": "81f2d8dcae851480148271519821a7bcc097dd7777a90b84226e66f601539b62"
     },
     "arm64-v8a": {
-      "url": "https://github.com/lamzoudiayoub/noor-releases/releases/download/v1.29.0/noor-1.29.0.apk",
-      "size": 51080455,
-      "sha256": "71bc2f1c1347d5c81058f294183e8bb6c8fd4eff2115b62a0d91d0067fb19001"
+      "url": "https://github.com/lamzoudiayoub/noor-releases/releases/download/v1.30.0/noor-1.30.0.apk",
+      "size": 52851070,
+      "sha256": "81f2d8dcae851480148271519821a7bcc097dd7777a90b84226e66f601539b62"
     },
     "armeabi-v7a": {
-      "url": "https://github.com/lamzoudiayoub/noor-releases/releases/download/v1.29.0/noor-1.29.0.apk",
-      "size": 51080455,
-      "sha256": "71bc2f1c1347d5c81058f294183e8bb6c8fd4eff2115b62a0d91d0067fb19001"
+      "url": "https://github.com/lamzoudiayoub/noor-releases/releases/download/v1.30.0/noor-1.30.0.apk",
+      "size": 52851070,
+      "sha256": "81f2d8dcae851480148271519821a7bcc097dd7777a90b84226e66f601539b62"
     }
   }
 }
