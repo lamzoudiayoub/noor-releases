@@ -1,15 +1,23 @@
 {
-  "versionCode": 39,
-  "versionName": "1.30.0",
+  "versionCode": 40,
+  "versionName": "1.31.0",
   "level": "minor",
   "minSdk": 23,
   "notes": {
-    "ar": "مسبحة المجرّة: كواكب وأقمار ومذنّبات وسُدُم ونجوم كبيرة داخل الخرز\nمقترحات مبنية على ما تستمع إليه في الرئيسية، وكل بطاقة تذكر سببها\nتمرير أخفّ في كل الشاشات وشريط تنقّل يفتح بسلاسة\nالإذاعات مقسّمة إلى أقسام حسب نوعها\nالموسوعات في المكتبة: أمهات الكتب حسب الموضوع\nأرسل ملاحظتك من الإعدادات أو بهزّ الهاتف\nتغيير التلاوة يكمل من الآية نفسها\nدليل ألوان التجويد بأمثلة من كامل المصحف\nبطاقات المحتوى اليومي بحجم ثابت، وطريقة الحساب التلقائية تُظهر اسم الجهة",
-    "en": "Galaxy misbaha: planets, moons, comets, nebulae and big stars inside the beads\nHome suggestions built from what you listen to, each card saying why\nLighter scrolling on every screen and a tab bar that opens smoothly\nRadios sorted into sections by what they broadcast\nEncyclopedias in the Library: the classical books by topic\nSend a note from Settings or by shaking the phone\nChanging recitation carries on from the same ayah\nTajweed colour guide with examples from the whole Mushaf\nDaily cards of one fixed size, and the automatic prayer method shows its authority",
-    "fr": "Misbaha galaxie : planètes, lunes, comètes, nébuleuses et grandes étoiles dans les perles\nSuggestions de l’accueil tirées de vos écoutes, chaque carte dit pourquoi\nDéfilement plus léger sur tous les écrans et barre d’onglets qui s’ouvre en douceur\nRadios classées par sections selon ce qu’elles diffusent\nEncyclopédies dans la Bibliothèque : les livres classiques par thème\nEnvoyez une remarque depuis les Réglages ou en secouant le téléphone\nChanger de récitation reprend au même verset\nGuide des couleurs du tajwid avec des exemples de tout le Mushaf\nCartes du jour de taille fixe, et la méthode de calcul automatique indique son autorité"
+    "ar": "دروس العلماء: دروس صوتية ومرئية مع تفريغها والبحث فيها\nإذاعة الدروس: محطة مباشرة ببرامج طوال اليوم\nمواسم الطاعات: الجمعة والعيدان وعشر ذي الحجة وعرفة والصيام المستحب مع تذكيراتها\nقصص الأنبياء صوتيًا مع الخريطة والكرة الأرضية وصور أماكنها\nوصل: شغّل على التلفاز وتحكّم به من هاتفك",
+    "en": "Scholars' lessons: audio and video lessons with their transcripts and search\nLessons radio: a live station with programmes all day\nSeasons: Friday, the two Eids, the ten days of Dhul-Hijjah, Arafah and the sunnah fasts, with reminders\nThe prophets' stories in audio, with a map, a globe and photos of their places\nWasl: play on your TV and control it from your phone",
+    "fr": "Leçons des savants : leçons audio et vidéo avec transcription et recherche\nRadio des leçons : une station en direct avec des programmes toute la journée\nSaisons : le vendredi, les deux Aïds, les dix jours de Dhoul-Hijja, Arafat et les jeûnes surérogatoires, avec rappels\nLes histoires des prophètes en audio, avec carte, globe et photos des lieux\nWasl : écoutez sur la télévision et pilotez-la depuis votre téléphone"
   },
-  "notesVersion": "1.30.0",
+  "notesVersion": "1.31.0",
   "history": [
+    {
+      "version": "1.30.0",
+      "notes": {
+        "ar": "مسبحة المجرّة: كواكب وأقمار ومذنّبات وسُدُم ونجوم كبيرة داخل الخرز\nمقترحات مبنية على ما تستمع إليه في الرئيسية، وكل بطاقة تذكر سببها\nتمرير أخفّ في كل الشاشات وشريط تنقّل يفتح بسلاسة\nالإذاعات مقسّمة إلى أقسام حسب نوعها\nالموسوعات في المكتبة: أمهات الكتب حسب الموضوع\nأرسل ملاحظتك من الإعدادات أو بهزّ الهاتف\nتغيير التلاوة يكمل من الآية نفسها\nدليل ألوان التجويد بأمثلة من كامل المصحف\nبطاقات المحتوى اليومي بحجم ثابت، وطريقة الحساب التلقائية تُظهر اسم الجهة",
+        "en": "Galaxy misbaha: planets, moons, comets, nebulae and big stars inside the beads\nHome suggestions built from what you listen to, each card saying why\nLighter scrolling on every screen and a tab bar that opens smoothly\nRadios sorted into sections by what they broadcast\nEncyclopedias in the Library: the classical books by topic\nSend a note from Settings or by shaking the phone\nChanging recitation carries on from the same ayah\nTajweed colour guide with examples from the whole Mushaf\nDaily cards of one fixed size, and the automatic prayer method shows its authority",
+        "fr": "Misbaha galaxie : planètes, lunes, comètes, nébuleuses et grandes étoiles dans les perles\nSuggestions de l’accueil tirées de vos écoutes, chaque carte dit pourquoi\nDéfilement plus léger sur tous les écrans et barre d’onglets qui s’ouvre en douceur\nRadios classées par sections selon ce qu’elles diffusent\nEncyclopédies dans la Bibliothèque : les livres classiques par thème\nEnvoyez une remarque depuis les Réglages ou en secouant le téléphone\nChanger de récitation reprend au même verset\nGuide des couleurs du tajwid avec des exemples de tout le Mushaf\nCartes du jour de taille fixe, et la méthode de calcul automatique indique son autorité"
+      }
+    },
     {
       "version": "1.29.0",
       "notes": {
@@ -121,31 +129,23 @@
         "en": "The app is much lighter on your phone: it runs cooler and uses less battery while you listen\nThe card of the ayah being recited is clearer frosted glass, and solid in Lite mode\nThe compass on Home only runs while you can see it",
         "fr": "L'application est bien plus légère : le téléphone chauffe moins et la batterie dure plus pendant l'écoute\nLa carte du verset récité est en verre dépoli plus net, et pleine en mode léger\nLa boussole de l'accueil ne tourne que lorsqu'elle est visible"
       }
-    },
-    {
-      "version": "1.16.0",
-      "notes": {
-        "ar": "مع عرض الآيات يصغر الغلاف بحركة سلسة ليصبح صورة صغيرة أمام اسم السورة والقارئ\nزرّا المفضلة والمزيد في الصف السفلي، والقائمة بزجاج سائل حقيقي\nبطاقة الآية التي تُتلى الآن بزجاج سائل مع ضبابية\nوضع التركيز صار اسمه «الواحة»",
-        "en": "With the ayahs shown, the cover shrinks smoothly into a small picture in front of the surah and reciter names\nFavourite and More are in the bottom row, and the menu is real Liquid Glass\nThe card of the ayah being recited is Liquid Glass with blur\nConcentration mode is now called Oasis",
-        "fr": "Avec les versets affichés, la pochette se réduit en douceur en une petite image devant les noms de la sourate et du récitant\nFavori et Plus sont dans la rangée du bas, et le menu est en vrai Liquid Glass\nLa carte du verset récité est en Liquid Glass avec flou\nLe mode concentration s'appelle désormais Oasis"
-      }
     }
   ],
   "apks": {
     "universal": {
-      "url": "https://github.com/lamzoudiayoub/noor-releases/releases/download/v1.30.0/noor-1.30.0.apk",
-      "size": 52851070,
-      "sha256": "81f2d8dcae851480148271519821a7bcc097dd7777a90b84226e66f601539b62"
+      "url": "https://github.com/lamzoudiayoub/noor-releases/releases/download/v1.31.0/noor-1.31.0.apk",
+      "size": 54629690,
+      "sha256": "ec9518ac877bf758c3f86180955b7bf30349496b7cb326e5f02c0b07a4267577"
     },
     "arm64-v8a": {
-      "url": "https://github.com/lamzoudiayoub/noor-releases/releases/download/v1.30.0/noor-1.30.0.apk",
-      "size": 52851070,
-      "sha256": "81f2d8dcae851480148271519821a7bcc097dd7777a90b84226e66f601539b62"
+      "url": "https://github.com/lamzoudiayoub/noor-releases/releases/download/v1.31.0/noor-1.31.0.apk",
+      "size": 54629690,
+      "sha256": "ec9518ac877bf758c3f86180955b7bf30349496b7cb326e5f02c0b07a4267577"
     },
     "armeabi-v7a": {
-      "url": "https://github.com/lamzoudiayoub/noor-releases/releases/download/v1.30.0/noor-1.30.0.apk",
-      "size": 52851070,
-      "sha256": "81f2d8dcae851480148271519821a7bcc097dd7777a90b84226e66f601539b62"
+      "url": "https://github.com/lamzoudiayoub/noor-releases/releases/download/v1.31.0/noor-1.31.0.apk",
+      "size": 54629690,
+      "sha256": "ec9518ac877bf758c3f86180955b7bf30349496b7cb326e5f02c0b07a4267577"
     }
   }
 }
