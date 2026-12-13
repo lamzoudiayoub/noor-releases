@@ -1,15 +1,23 @@
 {
-  "versionCode": 40,
-  "versionName": "1.31.0",
+  "versionCode": 41,
+  "versionName": "1.32.0",
   "level": "minor",
   "minSdk": 23,
   "notes": {
-    "ar": "دروس العلماء: دروس صوتية ومرئية مع تفريغها والبحث فيها\nإذاعة الدروس: محطة مباشرة ببرامج طوال اليوم\nمواسم الطاعات: الجمعة والعيدان وعشر ذي الحجة وعرفة والصيام المستحب مع تذكيراتها\nقصص الأنبياء صوتيًا مع الخريطة والكرة الأرضية وصور أماكنها\nوصل: شغّل على التلفاز وتحكّم به من هاتفك",
-    "en": "Scholars' lessons: audio and video lessons with their transcripts and search\nLessons radio: a live station with programmes all day\nSeasons: Friday, the two Eids, the ten days of Dhul-Hijjah, Arafah and the sunnah fasts, with reminders\nThe prophets' stories in audio, with a map, a globe and photos of their places\nWasl: play on your TV and control it from your phone",
-    "fr": "Leçons des savants : leçons audio et vidéo avec transcription et recherche\nRadio des leçons : une station en direct avec des programmes toute la journée\nSaisons : le vendredi, les deux Aïds, les dix jours de Dhoul-Hijja, Arafat et les jeûnes surérogatoires, avec rappels\nLes histoires des prophètes en audio, avec carte, globe et photos des lieux\nWasl : écoutez sur la télévision et pilotez-la depuis votre téléphone"
+    "ar": "ركن الصغار: حروف وكلمات بصوت مسجّل حقيقي، السور، قصص الأنبياء بأسئلة، وقفل للوالدين\nصانع بطاقات واحد: آيات أو كلماتك، تهاني المناسبات، ومعرض للبطاقات المحفوظة\nشاشة واحدة للإشعارات فيها كل التنبيهات، بما فيها تذكيرات رمضان\nالصيام والورد وسورة الكهف والأذكار تُسجَّل مرة واحدة وتظهر نفسها في كل مكان\nتاريخ هجري واحد في الرئيسية وشاشة الأذان والتقويم مع تعديل الأيام\nإصلاحات وتحسينات",
+    "en": "Kids' corner: letters and words in a real recorded voice, surahs, prophets' stories with questions, and a parents' lock\nOne card maker: ayahs or your own words, occasion greetings and a gallery of saved cards\nOne notifications screen with every alert, Ramadan reminders included\nFasting, the Quran wird, Al-Kahf and the adhkar are recorded once and shown the same everywhere\nOne Hijri date on Home, the adhan screen and the calendar, with your day adjustment\nFixes and improvements",
+    "fr": "Coin des enfants : lettres et mots à la voix enregistrée, sourates, histoires des prophètes avec questions et verrou parental\nUn seul créateur de cartes : versets ou vos propres mots, vœux des occasions et galerie des cartes\nUn seul écran de notifications avec toutes les alertes, rappels du Ramadan compris\nJeûne, wird du Coran, Al-Kahf et adhkar enregistrés une seule fois et identiques partout\nUne seule date hégirienne sur l'accueil, l'écran de l'adhan et le calendrier, avec votre ajustement\nCorrections et améliorations"
   },
-  "notesVersion": "1.31.0",
+  "notesVersion": "1.32.0",
   "history": [
+    {
+      "version": "1.31.0",
+      "notes": {
+        "ar": "دروس العلماء: دروس صوتية ومرئية مع تفريغها والبحث فيها\nإذاعة الدروس: محطة مباشرة ببرامج طوال اليوم\nمواسم الطاعات: الجمعة والعيدان وعشر ذي الحجة وعرفة والصيام المستحب مع تذكيراتها\nقصص الأنبياء صوتيًا مع الخريطة والكرة الأرضية وصور أماكنها\nوصل: شغّل على التلفاز وتحكّم به من هاتفك",
+        "en": "Scholars' lessons: audio and video lessons with their transcripts and search\nLessons radio: a live station with programmes all day\nSeasons: Friday, the two Eids, the ten days of Dhul-Hijjah, Arafah and the sunnah fasts, with reminders\nThe prophets' stories in audio, with a map, a globe and photos of their places\nWasl: play on your TV and control it from your phone",
+        "fr": "Leçons des savants : leçons audio et vidéo avec transcription et recherche\nRadio des leçons : une station en direct avec des programmes toute la journée\nSaisons : le vendredi, les deux Aïds, les dix jours de Dhoul-Hijja, Arafat et les jeûnes surérogatoires, avec rappels\nLes histoires des prophètes en audio, avec carte, globe et photos des lieux\nWasl : écoutez sur la télévision et pilotez-la depuis votre téléphone"
+      }
+    },
     {
       "version": "1.30.0",
       "notes": {
@@ -121,31 +129,23 @@
         "en": "Full-screen adhan at prayer time, even on the lock screen: slide to stop it or read the supplication after the adhan\nA volume key stops the adhan gently, like silencing a ringing phone\nA picture for each prayer time behind the next-prayer card",
         "fr": "Adhan en plein écran à l'heure de la prière, même sur l'écran verrouillé : glissez pour l'arrêter ou lisez l'invocation après l'adhan\nUn bouton de volume arrête l'adhan en douceur, comme pour faire taire une sonnerie\nUne image pour chaque heure de prière derrière la carte de la prochaine prière"
       }
-    },
-    {
-      "version": "1.17.0",
-      "notes": {
-        "ar": "التطبيق أخف بكثير على الهاتف: أقل حرارة وأقل استهلاكًا للبطارية أثناء الاستماع\nبطاقة الآية التي تُتلى الآن بزجاج ضبابي أوضح، وصلبة في الوضع الخفيف\nالبوصلة في الرئيسية تعمل فقط حين تكون ظاهرة",
-        "en": "The app is much lighter on your phone: it runs cooler and uses less battery while you listen\nThe card of the ayah being recited is clearer frosted glass, and solid in Lite mode\nThe compass on Home only runs while you can see it",
-        "fr": "L'application est bien plus légère : le téléphone chauffe moins et la batterie dure plus pendant l'écoute\nLa carte du verset récité est en verre dépoli plus net, et pleine en mode léger\nLa boussole de l'accueil ne tourne que lorsqu'elle est visible"
-      }
     }
   ],
   "apks": {
     "universal": {
-      "url": "https://github.com/lamzoudiayoub/noor-releases/releases/download/v1.31.0/noor-1.31.0.apk",
-      "size": 54629690,
-      "sha256": "ec9518ac877bf758c3f86180955b7bf30349496b7cb326e5f02c0b07a4267577"
+      "url": "https://github.com/lamzoudiayoub/noor-releases/releases/download/v1.32.0/noor-1.32.0.apk",
+      "size": 58135505,
+      "sha256": "271b3300c2b61818d1f9f8cf870eca855ef75e994ba5161088e4ce4b4e4f157c"
     },
     "arm64-v8a": {
-      "url": "https://github.com/lamzoudiayoub/noor-releases/releases/download/v1.31.0/noor-1.31.0.apk",
-      "size": 54629690,
-      "sha256": "ec9518ac877bf758c3f86180955b7bf30349496b7cb326e5f02c0b07a4267577"
+      "url": "https://github.com/lamzoudiayoub/noor-releases/releases/download/v1.32.0/noor-1.32.0.apk",
+      "size": 58135505,
+      "sha256": "271b3300c2b61818d1f9f8cf870eca855ef75e994ba5161088e4ce4b4e4f157c"
     },
     "armeabi-v7a": {
-      "url": "https://github.com/lamzoudiayoub/noor-releases/releases/download/v1.31.0/noor-1.31.0.apk",
-      "size": 54629690,
-      "sha256": "ec9518ac877bf758c3f86180955b7bf30349496b7cb326e5f02c0b07a4267577"
+      "url": "https://github.com/lamzoudiayoub/noor-releases/releases/download/v1.32.0/noor-1.32.0.apk",
+      "size": 58135505,
+      "sha256": "271b3300c2b61818d1f9f8cf870eca855ef75e994ba5161088e4ce4b4e4f157c"
     }
   }
 }
