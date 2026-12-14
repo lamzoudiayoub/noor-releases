@@ -1,15 +1,23 @@
 {
-  "versionCode": 41,
-  "versionName": "1.32.0",
+  "versionCode": 42,
+  "versionName": "1.33.0",
   "level": "minor",
   "minSdk": 23,
   "notes": {
-    "ar": "ركن الصغار: حروف وكلمات بصوت مسجّل حقيقي، السور، قصص الأنبياء بأسئلة، وقفل للوالدين\nصانع بطاقات واحد: آيات أو كلماتك، تهاني المناسبات، ومعرض للبطاقات المحفوظة\nشاشة واحدة للإشعارات فيها كل التنبيهات، بما فيها تذكيرات رمضان\nالصيام والورد وسورة الكهف والأذكار تُسجَّل مرة واحدة وتظهر نفسها في كل مكان\nتاريخ هجري واحد في الرئيسية وشاشة الأذان والتقويم مع تعديل الأيام\nإصلاحات وتحسينات",
-    "en": "Kids' corner: letters and words in a real recorded voice, surahs, prophets' stories with questions, and a parents' lock\nOne card maker: ayahs or your own words, occasion greetings and a gallery of saved cards\nOne notifications screen with every alert, Ramadan reminders included\nFasting, the Quran wird, Al-Kahf and the adhkar are recorded once and shown the same everywhere\nOne Hijri date on Home, the adhan screen and the calendar, with your day adjustment\nFixes and improvements",
-    "fr": "Coin des enfants : lettres et mots à la voix enregistrée, sourates, histoires des prophètes avec questions et verrou parental\nUn seul créateur de cartes : versets ou vos propres mots, vœux des occasions et galerie des cartes\nUn seul écran de notifications avec toutes les alertes, rappels du Ramadan compris\nJeûne, wird du Coran, Al-Kahf et adhkar enregistrés une seule fois et identiques partout\nUne seule date hégirienne sur l'accueil, l'écran de l'adhan et le calendrier, avec votre ajustement\nCorrections et améliorations"
+    "ar": "البرامج في دروس العلماء: برامج الدعاة الصوتية والمرئية (خواطر، السويدان، عمرو خالد وغيرهم)\nالمقدّمون في بطاقات بصورهم مثل القرّاء، ولكل مقدّم صفحته\nعنوان كل حلقة بدل رقمها\nمشغّل الفيديو من نور: وضع التركيز وملء الشاشة بالعرض\nاقتراحات ذكية للبرامج في الرئيسية، ومتابعة الاستماع من حيث توقفت\nالبرامج الصوتية في أندرويد أوتو بصورها",
+    "en": "Programmes in Scholars' lessons: presenters' audio and video programmes (Khawater, Suwaidan, Amr Khaled and more)\nPresenters as photo cards like the reciters, each with their own page\nEach episode shows its title instead of a number\nNoor's own video player: focus mode and landscape full screen\nSmart programme suggestions on Home, and continue listening where you stopped\nAudio programmes in Android Auto with their pictures",
+    "fr": "Émissions dans les leçons des savants : émissions audio et vidéo des prédicateurs (Khawater, Suwaidan, Amr Khaled et d'autres)\nLes présentateurs en cartes avec leur photo, comme les récitateurs, chacun avec sa page\nChaque épisode affiche son titre au lieu d'un numéro\nLe lecteur vidéo de Noor : mode concentration et plein écran en paysage\nSuggestions d'émissions intelligentes sur l'accueil, et reprise de l'écoute là où vous vous êtes arrêté\nLes émissions audio dans Android Auto avec leurs images"
   },
-  "notesVersion": "1.32.0",
+  "notesVersion": "1.33.0",
   "history": [
+    {
+      "version": "1.32.0",
+      "notes": {
+        "ar": "ركن الصغار: حروف وكلمات بصوت مسجّل حقيقي، السور، قصص الأنبياء بأسئلة، وقفل للوالدين\nصانع بطاقات واحد: آيات أو كلماتك، تهاني المناسبات، ومعرض للبطاقات المحفوظة\nشاشة واحدة للإشعارات فيها كل التنبيهات، بما فيها تذكيرات رمضان\nالصيام والورد وسورة الكهف والأذكار تُسجَّل مرة واحدة وتظهر نفسها في كل مكان\nتاريخ هجري واحد في الرئيسية وشاشة الأذان والتقويم مع تعديل الأيام\nإصلاحات وتحسينات",
+        "en": "Kids' corner: letters and words in a real recorded voice, surahs, prophets' stories with questions, and a parents' lock\nOne card maker: ayahs or your own words, occasion greetings and a gallery of saved cards\nOne notifications screen with every alert, Ramadan reminders included\nFasting, the Quran wird, Al-Kahf and the adhkar are recorded once and shown the same everywhere\nOne Hijri date on Home, the adhan screen and the calendar, with your day adjustment\nFixes and improvements",
+        "fr": "Coin des enfants : lettres et mots à la voix enregistrée, sourates, histoires des prophètes avec questions et verrou parental\nUn seul créateur de cartes : versets ou vos propres mots, vœux des occasions et galerie des cartes\nUn seul écran de notifications avec toutes les alertes, rappels du Ramadan compris\nJeûne, wird du Coran, Al-Kahf et adhkar enregistrés une seule fois et identiques partout\nUne seule date hégirienne sur l'accueil, l'écran de l'adhan et le calendrier, avec votre ajustement\nCorrections et améliorations"
+      }
+    },
     {
       "version": "1.31.0",
       "notes": {
@@ -121,31 +129,23 @@
         "en": "A new start screen and first-run setup: language, what Noor needs and why, notifications, your place and how the times are calculated\nA progress bar instead of the ring on the next-prayer card, and a small icon for each prayer\nFix: a city you type is now placed at its real location, so offline times are accurate",
         "fr": "Nouvel écran de démarrage et configuration au premier lancement : langue, ce dont Noor a besoin et pourquoi, notifications, votre lieu et le calcul des horaires\nUne barre de progression à la place de l'anneau sur la carte de la prochaine prière, et une petite icône pour chaque prière\nCorrectif : une ville saisie est maintenant placée à sa vraie position, pour des horaires hors ligne exacts"
       }
-    },
-    {
-      "version": "1.18.0",
-      "notes": {
-        "ar": "الأذان بملء الشاشة عند دخول الوقت، حتى على شاشة القفل: اسحب لإيقافه أو اقرأ دعاء ما بعد الأذان\nزر الصوت يوقف الأذان بهدوء، كما يُسكت رنين الهاتف\nصورة لكل وقت صلاة خلف بطاقة الصلاة القادمة",
-        "en": "Full-screen adhan at prayer time, even on the lock screen: slide to stop it or read the supplication after the adhan\nA volume key stops the adhan gently, like silencing a ringing phone\nA picture for each prayer time behind the next-prayer card",
-        "fr": "Adhan en plein écran à l'heure de la prière, même sur l'écran verrouillé : glissez pour l'arrêter ou lisez l'invocation après l'adhan\nUn bouton de volume arrête l'adhan en douceur, comme pour faire taire une sonnerie\nUne image pour chaque heure de prière derrière la carte de la prochaine prière"
-      }
     }
   ],
   "apks": {
     "universal": {
-      "url": "https://github.com/lamzoudiayoub/noor-releases/releases/download/v1.32.0/noor-1.32.0.apk",
-      "size": 58135505,
-      "sha256": "271b3300c2b61818d1f9f8cf870eca855ef75e994ba5161088e4ce4b4e4f157c"
+      "url": "https://github.com/lamzoudiayoub/noor-releases/releases/download/v1.33.0/noor-1.33.0.apk",
+      "size": 59030941,
+      "sha256": "8d722315b47d5e70f08de27a5382b2112010af63d3f9333e8dc1a40aa42cbf55"
     },
     "arm64-v8a": {
-      "url": "https://github.com/lamzoudiayoub/noor-releases/releases/download/v1.32.0/noor-1.32.0.apk",
-      "size": 58135505,
-      "sha256": "271b3300c2b61818d1f9f8cf870eca855ef75e994ba5161088e4ce4b4e4f157c"
+      "url": "https://github.com/lamzoudiayoub/noor-releases/releases/download/v1.33.0/noor-1.33.0.apk",
+      "size": 59030941,
+      "sha256": "8d722315b47d5e70f08de27a5382b2112010af63d3f9333e8dc1a40aa42cbf55"
     },
     "armeabi-v7a": {
-      "url": "https://github.com/lamzoudiayoub/noor-releases/releases/download/v1.32.0/noor-1.32.0.apk",
-      "size": 58135505,
-      "sha256": "271b3300c2b61818d1f9f8cf870eca855ef75e994ba5161088e4ce4b4e4f157c"
+      "url": "https://github.com/lamzoudiayoub/noor-releases/releases/download/v1.33.0/noor-1.33.0.apk",
+      "size": 59030941,
+      "sha256": "8d722315b47d5e70f08de27a5382b2112010af63d3f9333e8dc1a40aa42cbf55"
     }
   }
 }
