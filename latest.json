@@ -1,15 +1,23 @@
 {
-  "versionCode": 42,
-  "versionName": "1.33.0",
+  "versionCode": 43,
+  "versionName": "1.34.0",
   "level": "minor",
   "minSdk": 23,
   "notes": {
-    "ar": "البرامج في دروس العلماء: برامج الدعاة الصوتية والمرئية (خواطر، السويدان، عمرو خالد وغيرهم)\nالمقدّمون في بطاقات بصورهم مثل القرّاء، ولكل مقدّم صفحته\nعنوان كل حلقة بدل رقمها\nمشغّل الفيديو من نور: وضع التركيز وملء الشاشة بالعرض\nاقتراحات ذكية للبرامج في الرئيسية، ومتابعة الاستماع من حيث توقفت\nالبرامج الصوتية في أندرويد أوتو بصورها",
-    "en": "Programmes in Scholars' lessons: presenters' audio and video programmes (Khawater, Suwaidan, Amr Khaled and more)\nPresenters as photo cards like the reciters, each with their own page\nEach episode shows its title instead of a number\nNoor's own video player: focus mode and landscape full screen\nSmart programme suggestions on Home, and continue listening where you stopped\nAudio programmes in Android Auto with their pictures",
-    "fr": "Émissions dans les leçons des savants : émissions audio et vidéo des prédicateurs (Khawater, Suwaidan, Amr Khaled et d'autres)\nLes présentateurs en cartes avec leur photo, comme les récitateurs, chacun avec sa page\nChaque épisode affiche son titre au lieu d'un numéro\nLe lecteur vidéo de Noor : mode concentration et plein écran en paysage\nSuggestions d'émissions intelligentes sur l'accueil, et reprise de l'écoute là où vous vous êtes arrêté\nLes émissions audio dans Android Auto avec leurs images"
+    "ar": "32 برنامجًا صوتيًا جديدًا: راغب السرجاني، سعيد الكملي، عثمان الخميس، صالح المغامسي\nأندرويد أوتو: 7 مقدّمين بدل 3، وقائمة البرامج تتجدّد وحدها في السيارة\nرمز التثبيت على أندرويد تي في في صفحة الوصل",
+    "en": "32 new audio programmes: Ragheb al-Sergani, Sa'id al-Kamali, Othman al-Khamis, Saleh al-Maghamsi\nAndroid Auto: 7 presenters instead of 3, and the programmes list now updates by itself in the car\nThe install code for Android TV is now on the Wasl page",
+    "fr": "32 nouvelles émissions audio : Ragheb al-Sergani, Saïd al-Kamali, Othman al-Khamis, Saleh al-Maghamsi\nAndroid Auto : 7 présentateurs au lieu de 3, et la liste des émissions se met à jour seule dans la voiture\nLe code d'installation pour Android TV est sur la page Wasl"
   },
-  "notesVersion": "1.33.0",
+  "notesVersion": "1.34.0",
   "history": [
+    {
+      "version": "1.33.0",
+      "notes": {
+        "ar": "البرامج في دروس العلماء: برامج الدعاة الصوتية والمرئية (خواطر، السويدان، عمرو خالد وغيرهم)\nالمقدّمون في بطاقات بصورهم مثل القرّاء، ولكل مقدّم صفحته\nعنوان كل حلقة بدل رقمها\nمشغّل الفيديو من نور: وضع التركيز وملء الشاشة بالعرض\nاقتراحات ذكية للبرامج في الرئيسية، ومتابعة الاستماع من حيث توقفت\nالبرامج الصوتية في أندرويد أوتو بصورها",
+        "en": "Programmes in Scholars' lessons: presenters' audio and video programmes (Khawater, Suwaidan, Amr Khaled and more)\nPresenters as photo cards like the reciters, each with their own page\nEach episode shows its title instead of a number\nNoor's own video player: focus mode and landscape full screen\nSmart programme suggestions on Home, and continue listening where you stopped\nAudio programmes in Android Auto with their pictures",
+        "fr": "Émissions dans les leçons des savants : émissions audio et vidéo des prédicateurs (Khawater, Suwaidan, Amr Khaled et d'autres)\nLes présentateurs en cartes avec leur photo, comme les récitateurs, chacun avec sa page\nChaque épisode affiche son titre au lieu d'un numéro\nLe lecteur vidéo de Noor : mode concentration et plein écran en paysage\nSuggestions d'émissions intelligentes sur l'accueil, et reprise de l'écoute là où vous vous êtes arrêté\nLes émissions audio dans Android Auto avec leurs images"
+      }
+    },
     {
       "version": "1.32.0",
       "notes": {
@@ -121,31 +129,23 @@
         "en": "Real photos of the Koutoubia mosque on the prayer-time cards in Morocco\nHome's date card: one half for the date (opens the calendar), the other for the adhkar of this moment, by the prayer times\nA smooth transition from the splash screen into the app\nCard labels easier to read in every script\nAll photo credits are now in Settings → Sources\n\"My corner\" tools and a library of books and audio books",
         "fr": "Vraies photos de la mosquée Koutoubia sur les cartes des heures de prière au Maroc\nCarte de la date sur l'accueil : une moitié pour la date (ouvre le calendrier), l'autre pour les adhkar du moment, selon les prières\nUne transition fluide de l'écran de démarrage vers l'application\nTextes des cartes plus lisibles avec chaque écriture\nTous les crédits photo sont maintenant dans Réglages → Sources\nOutils « Mon coin » et bibliothèque de livres et livres audio"
       }
-    },
-    {
-      "version": "1.19.0",
-      "notes": {
-        "ar": "شاشة بداية جديدة وخطوات إعداد عند أول تشغيل: اللغة، ما يحتاجه نور ولماذا، الإشعارات، مكانك، وطريقة حساب المواقيت\nشريط تقدم بدل الدائرة في بطاقة الصلاة القادمة، وأيقونة صغيرة لكل صلاة\nإصلاح: المدينة التي تكتبها تُحدَّد الآن بموقعها الصحيح، فتصبح المواقيت دون اتصال دقيقة",
-        "en": "A new start screen and first-run setup: language, what Noor needs and why, notifications, your place and how the times are calculated\nA progress bar instead of the ring on the next-prayer card, and a small icon for each prayer\nFix: a city you type is now placed at its real location, so offline times are accurate",
-        "fr": "Nouvel écran de démarrage et configuration au premier lancement : langue, ce dont Noor a besoin et pourquoi, notifications, votre lieu et le calcul des horaires\nUne barre de progression à la place de l'anneau sur la carte de la prochaine prière, et une petite icône pour chaque prière\nCorrectif : une ville saisie est maintenant placée à sa vraie position, pour des horaires hors ligne exacts"
-      }
     }
   ],
   "apks": {
     "universal": {
-      "url": "https://github.com/lamzoudiayoub/noor-releases/releases/download/v1.33.0/noor-1.33.0.apk",
-      "size": 59030941,
-      "sha256": "8d722315b47d5e70f08de27a5382b2112010af63d3f9333e8dc1a40aa42cbf55"
+      "url": "https://github.com/lamzoudiayoub/noor-releases/releases/download/v1.34.0/noor-1.34.0.apk",
+      "size": 59444103,
+      "sha256": "d7a95d231b90282ef6c1ad9660099153a4ca21d251206335446a2f8ba3f71784"
     },
     "arm64-v8a": {
-      "url": "https://github.com/lamzoudiayoub/noor-releases/releases/download/v1.33.0/noor-1.33.0.apk",
-      "size": 59030941,
-      "sha256": "8d722315b47d5e70f08de27a5382b2112010af63d3f9333e8dc1a40aa42cbf55"
+      "url": "https://github.com/lamzoudiayoub/noor-releases/releases/download/v1.34.0/noor-1.34.0.apk",
+      "size": 59444103,
+      "sha256": "d7a95d231b90282ef6c1ad9660099153a4ca21d251206335446a2f8ba3f71784"
     },
     "armeabi-v7a": {
-      "url": "https://github.com/lamzoudiayoub/noor-releases/releases/download/v1.33.0/noor-1.33.0.apk",
-      "size": 59030941,
-      "sha256": "8d722315b47d5e70f08de27a5382b2112010af63d3f9333e8dc1a40aa42cbf55"
+      "url": "https://github.com/lamzoudiayoub/noor-releases/releases/download/v1.34.0/noor-1.34.0.apk",
+      "size": 59444103,
+      "sha256": "d7a95d231b90282ef6c1ad9660099153a4ca21d251206335446a2f8ba3f71784"
     }
   }
 }
