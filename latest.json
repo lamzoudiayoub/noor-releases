@@ -1,15 +1,23 @@
 {
-  "versionCode": 43,
-  "versionName": "1.34.0",
+  "versionCode": 44,
+  "versionName": "1.35.0",
   "level": "minor",
   "minSdk": 23,
   "notes": {
-    "ar": "32 برنامجًا صوتيًا جديدًا: راغب السرجاني، سعيد الكملي، عثمان الخميس، صالح المغامسي\nأندرويد أوتو: 7 مقدّمين بدل 3، وقائمة البرامج تتجدّد وحدها في السيارة\nرمز التثبيت على أندرويد تي في في صفحة الوصل",
-    "en": "32 new audio programmes: Ragheb al-Sergani, Sa'id al-Kamali, Othman al-Khamis, Saleh al-Maghamsi\nAndroid Auto: 7 presenters instead of 3, and the programmes list now updates by itself in the car\nThe install code for Android TV is now on the Wasl page",
-    "fr": "32 nouvelles émissions audio : Ragheb al-Sergani, Saïd al-Kamali, Othman al-Khamis, Saleh al-Maghamsi\nAndroid Auto : 7 présentateurs au lieu de 3, et la liste des émissions se met à jour seule dans la voiture\nLe code d'installation pour Android TV est sur la page Wasl"
+    "ar": "مواقيت الصلاة دائمًا في الإشعارات، والصلاة القادمة واسم من أسماء الله كل يوم على شاشة القفل (في الهواتف التي تدعم ذلك)\nحلقتي: ختمة وذكر ودعاء مع العائلة والأصحاب، بلا حساب\n12 مقدّمًا جديدًا في البرامج، منهم حسن الحسيني ومحمد حسان وأبو إسحاق الحويني\nسجلّي: شهرك في الصلاة والقرآن والذكر في صفحة واحدة\nسورة الملك على الرئيسية كل ليلة، للقراءة أو الاستماع\nكل إشعار يفتح الصفحة التي يتحدث عنها\nحركة أهدأ بين الصفحات وافتتاح أسرع للتطبيق\nتحديثات الهاتف والتلفاز صارت مستقلة",
+    "en": "Prayer times always in your notifications, and the next prayer with a Name of Allah each day on the lock screen (on phones that support it)\nMy circle: a khatma, dhikr and duas shared with family and friends, with no account\n12 new presenters in Programmes, among them Hasan al-Husaini, Mohamed Hassan and Abu Ishaq al-Huwayni\nMy record: your month of prayer, Quran and dhikr on one page\nSurah Al-Mulk on Home every night, to read or listen to\nEvery notification opens the page it is about\nSmoother moves between pages and a faster opening\nPhone and TV updates are now separate",
+    "fr": "Les horaires de prière toujours dans vos notifications, et la prochaine prière avec un Nom d'Allah chaque jour sur l'écran verrouillé (sur les téléphones compatibles)\nMon cercle : une khatma, le dhikr et des douas partagés en famille et entre amis, sans compte\n12 nouveaux présentateurs dans les émissions, dont Hasan al-Husaini, Mohamed Hassan et Abu Ishaq al-Huwayni\nMon journal : votre mois de prière, de Coran et de dhikr sur une page\nLa sourate Al-Mulk sur l'accueil chaque nuit, à lire ou à écouter\nChaque notification ouvre la page dont elle parle\nDes passages plus fluides entre les pages et une ouverture plus rapide\nLes mises à jour du téléphone et de la télé sont maintenant séparées"
   },
-  "notesVersion": "1.34.0",
+  "notesVersion": "1.35.0",
   "history": [
+    {
+      "version": "1.34.0",
+      "notes": {
+        "ar": "32 برنامجًا صوتيًا جديدًا: راغب السرجاني، سعيد الكملي، عثمان الخميس، صالح المغامسي\nأندرويد أوتو: 7 مقدّمين بدل 3، وقائمة البرامج تتجدّد وحدها في السيارة\nرمز التثبيت على أندرويد تي في في صفحة الوصل",
+        "en": "32 new audio programmes: Ragheb al-Sergani, Sa'id al-Kamali, Othman al-Khamis, Saleh al-Maghamsi\nAndroid Auto: 7 presenters instead of 3, and the programmes list now updates by itself in the car\nThe install code for Android TV is now on the Wasl page",
+        "fr": "32 nouvelles émissions audio : Ragheb al-Sergani, Saïd al-Kamali, Othman al-Khamis, Saleh al-Maghamsi\nAndroid Auto : 7 présentateurs au lieu de 3, et la liste des émissions se met à jour seule dans la voiture\nLe code d'installation pour Android TV est sur la page Wasl"
+      }
+    },
     {
       "version": "1.33.0",
       "notes": {
@@ -121,31 +129,23 @@
         "en": "A new sky for each prayer time behind the next-prayer card and the adhan screen\nA new TV Home: prayer times beside the sections\nOn TV: solid cards with smooth corners, and your chosen script on Home and titles\nOn TV: default tilawah, Ramadan mode and offline use\nQibla guide above the dial, and the recitation menu in Quick play\nA surah you barely started now begins again from the basmala",
         "fr": "Un nouveau ciel pour chaque prière derrière la carte de la prochaine prière et l'écran de l'adhan\nUn nouvel accueil sur la TV : les horaires de prière à côté des rubriques\nSur la TV : cartes pleines aux coins doux, et votre écriture sur l'accueil et les titres\nSur la TV : tilawa par défaut, mode Ramadan et utilisation hors ligne\nGuide de la qibla au-dessus du cadran, et menu de récitation dans l'écoute rapide\nUne sourate à peine commencée reprend depuis la basmala"
       }
-    },
-    {
-      "version": "1.20.0",
-      "notes": {
-        "ar": "صور حقيقية لمسجد الكتبية في بطاقات أوقات الصلاة بالمغرب\nبطاقة التاريخ في الرئيسية: نصفها للتاريخ (يفتح التقويم) ونصفها لأذكار الوقت الحالي حسب الصلاة\nانتقال سلس من شاشة البداية إلى التطبيق\nنصوص البطاقات أوضح مع كل خط\nحقوق الصور كلها في الإعدادات ← المصادر\nأدوات «ركني» ومكتبة الكتب والكتب الصوتية",
-        "en": "Real photos of the Koutoubia mosque on the prayer-time cards in Morocco\nHome's date card: one half for the date (opens the calendar), the other for the adhkar of this moment, by the prayer times\nA smooth transition from the splash screen into the app\nCard labels easier to read in every script\nAll photo credits are now in Settings → Sources\n\"My corner\" tools and a library of books and audio books",
-        "fr": "Vraies photos de la mosquée Koutoubia sur les cartes des heures de prière au Maroc\nCarte de la date sur l'accueil : une moitié pour la date (ouvre le calendrier), l'autre pour les adhkar du moment, selon les prières\nUne transition fluide de l'écran de démarrage vers l'application\nTextes des cartes plus lisibles avec chaque écriture\nTous les crédits photo sont maintenant dans Réglages → Sources\nOutils « Mon coin » et bibliothèque de livres et livres audio"
-      }
     }
   ],
   "apks": {
     "universal": {
-      "url": "https://github.com/lamzoudiayoub/noor-releases/releases/download/v1.34.0/noor-1.34.0.apk",
-      "size": 59444103,
-      "sha256": "d7a95d231b90282ef6c1ad9660099153a4ca21d251206335446a2f8ba3f71784"
+      "url": "https://github.com/lamzoudiayoub/noor-releases/releases/download/v1.35.0/noor-1.35.0.apk",
+      "size": 58848858,
+      "sha256": "08fee56ece57ee0310ad4cbeb4c29d3e68136a51e365d6a1cf17c744f9a83a21"
     },
     "arm64-v8a": {
-      "url": "https://github.com/lamzoudiayoub/noor-releases/releases/download/v1.34.0/noor-1.34.0.apk",
-      "size": 59444103,
-      "sha256": "d7a95d231b90282ef6c1ad9660099153a4ca21d251206335446a2f8ba3f71784"
+      "url": "https://github.com/lamzoudiayoub/noor-releases/releases/download/v1.35.0/noor-1.35.0.apk",
+      "size": 58848858,
+      "sha256": "08fee56ece57ee0310ad4cbeb4c29d3e68136a51e365d6a1cf17c744f9a83a21"
     },
     "armeabi-v7a": {
-      "url": "https://github.com/lamzoudiayoub/noor-releases/releases/download/v1.34.0/noor-1.34.0.apk",
-      "size": 59444103,
-      "sha256": "d7a95d231b90282ef6c1ad9660099153a4ca21d251206335446a2f8ba3f71784"
+      "url": "https://github.com/lamzoudiayoub/noor-releases/releases/download/v1.35.0/noor-1.35.0.apk",
+      "size": 58848858,
+      "sha256": "08fee56ece57ee0310ad4cbeb4c29d3e68136a51e365d6a1cf17c744f9a83a21"
     }
   }
 }
