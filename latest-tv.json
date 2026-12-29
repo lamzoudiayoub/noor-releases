@@ -1,0 +1,151 @@
+{
+  "versionCode": 44,
+  "versionName": "1.35.0",
+  "level": "minor",
+  "minSdk": 23,
+  "notes": {
+    "ar": "مواقيت الصلاة دائمًا في الإشعارات، والصلاة القادمة واسم من أسماء الله كل يوم على شاشة القفل (في الهواتف التي تدعم ذلك)\nحلقتي: ختمة وذكر ودعاء مع العائلة والأصحاب، بلا حساب\n12 مقدّمًا جديدًا في البرامج، منهم حسن الحسيني ومحمد حسان وأبو إسحاق الحويني\nسجلّي: شهرك في الصلاة والقرآن والذكر في صفحة واحدة\nسورة الملك على الرئيسية كل ليلة، للقراءة أو الاستماع\nكل إشعار يفتح الصفحة التي يتحدث عنها\nحركة أهدأ بين الصفحات وافتتاح أسرع للتطبيق\nتحديثات الهاتف والتلفاز صارت مستقلة",
+    "en": "Prayer times always in your notifications, and the next prayer with a Name of Allah each day on the lock screen (on phones that support it)\nMy circle: a khatma, dhikr and duas shared with family and friends, with no account\n12 new presenters in Programmes, among them Hasan al-Husaini, Mohamed Hassan and Abu Ishaq al-Huwayni\nMy record: your month of prayer, Quran and dhikr on one page\nSurah Al-Mulk on Home every night, to read or listen to\nEvery notification opens the page it is about\nSmoother moves between pages and a faster opening\nPhone and TV updates are now separate",
+    "fr": "Les horaires de prière toujours dans vos notifications, et la prochaine prière avec un Nom d'Allah chaque jour sur l'écran verrouillé (sur les téléphones compatibles)\nMon cercle : une khatma, le dhikr et des douas partagés en famille et entre amis, sans compte\n12 nouveaux présentateurs dans les émissions, dont Hasan al-Husaini, Mohamed Hassan et Abu Ishaq al-Huwayni\nMon journal : votre mois de prière, de Coran et de dhikr sur une page\nLa sourate Al-Mulk sur l'accueil chaque nuit, à lire ou à écouter\nChaque notification ouvre la page dont elle parle\nDes passages plus fluides entre les pages et une ouverture plus rapide\nLes mises à jour du téléphone et de la télé sont maintenant séparées"
+  },
+  "notesVersion": "1.35.0",
+  "history": [
+    {
+      "version": "1.34.0",
+      "notes": {
+        "ar": "32 برنامجًا صوتيًا جديدًا: راغب السرجاني، سعيد الكملي، عثمان الخميس، صالح المغامسي\nأندرويد أوتو: 7 مقدّمين بدل 3، وقائمة البرامج تتجدّد وحدها في السيارة\nرمز التثبيت على أندرويد تي في في صفحة الوصل",
+        "en": "32 new audio programmes: Ragheb al-Sergani, Sa'id al-Kamali, Othman al-Khamis, Saleh al-Maghamsi\nAndroid Auto: 7 presenters instead of 3, and the programmes list now updates by itself in the car\nThe install code for Android TV is now on the Wasl page",
+        "fr": "32 nouvelles émissions audio : Ragheb al-Sergani, Saïd al-Kamali, Othman al-Khamis, Saleh al-Maghamsi\nAndroid Auto : 7 présentateurs au lieu de 3, et la liste des émissions se met à jour seule dans la voiture\nLe code d'installation pour Android TV est sur la page Wasl"
+      }
+    },
+    {
+      "version": "1.33.0",
+      "notes": {
+        "ar": "البرامج في دروس العلماء: برامج الدعاة الصوتية والمرئية (خواطر، السويدان، عمرو خالد وغيرهم)\nالمقدّمون في بطاقات بصورهم مثل القرّاء، ولكل مقدّم صفحته\nعنوان كل حلقة بدل رقمها\nمشغّل الفيديو من نور: وضع التركيز وملء الشاشة بالعرض\nاقتراحات ذكية للبرامج في الرئيسية، ومتابعة الاستماع من حيث توقفت\nالبرامج الصوتية في أندرويد أوتو بصورها",
+        "en": "Programmes in Scholars' lessons: presenters' audio and video programmes (Khawater, Suwaidan, Amr Khaled and more)\nPresenters as photo cards like the reciters, each with their own page\nEach episode shows its title instead of a number\nNoor's own video player: focus mode and landscape full screen\nSmart programme suggestions on Home, and continue listening where you stopped\nAudio programmes in Android Auto with their pictures",
+        "fr": "Émissions dans les leçons des savants : émissions audio et vidéo des prédicateurs (Khawater, Suwaidan, Amr Khaled et d'autres)\nLes présentateurs en cartes avec leur photo, comme les récitateurs, chacun avec sa page\nChaque épisode affiche son titre au lieu d'un numéro\nLe lecteur vidéo de Noor : mode concentration et plein écran en paysage\nSuggestions d'émissions intelligentes sur l'accueil, et reprise de l'écoute là où vous vous êtes arrêté\nLes émissions audio dans Android Auto avec leurs images"
+      }
+    },
+    {
+      "version": "1.32.0",
+      "notes": {
+        "ar": "ركن الصغار: حروف وكلمات بصوت مسجّل حقيقي، السور، قصص الأنبياء بأسئلة، وقفل للوالدين\nصانع بطاقات واحد: آيات أو كلماتك، تهاني المناسبات، ومعرض للبطاقات المحفوظة\nشاشة واحدة للإشعارات فيها كل التنبيهات، بما فيها تذكيرات رمضان\nالصيام والورد وسورة الكهف والأذكار تُسجَّل مرة واحدة وتظهر نفسها في كل مكان\nتاريخ هجري واحد في الرئيسية وشاشة الأذان والتقويم مع تعديل الأيام\nإصلاحات وتحسينات",
+        "en": "Kids' corner: letters and words in a real recorded voice, surahs, prophets' stories with questions, and a parents' lock\nOne card maker: ayahs or your own words, occasion greetings and a gallery of saved cards\nOne notifications screen with every alert, Ramadan reminders included\nFasting, the Quran wird, Al-Kahf and the adhkar are recorded once and shown the same everywhere\nOne Hijri date on Home, the adhan screen and the calendar, with your day adjustment\nFixes and improvements",
+        "fr": "Coin des enfants : lettres et mots à la voix enregistrée, sourates, histoires des prophètes avec questions et verrou parental\nUn seul créateur de cartes : versets ou vos propres mots, vœux des occasions et galerie des cartes\nUn seul écran de notifications avec toutes les alertes, rappels du Ramadan compris\nJeûne, wird du Coran, Al-Kahf et adhkar enregistrés une seule fois et identiques partout\nUne seule date hégirienne sur l'accueil, l'écran de l'adhan et le calendrier, avec votre ajustement\nCorrections et améliorations"
+      }
+    },
+    {
+      "version": "1.31.0",
+      "notes": {
+        "ar": "دروس العلماء: دروس صوتية ومرئية مع تفريغها والبحث فيها\nإذاعة الدروس: محطة مباشرة ببرامج طوال اليوم\nمواسم الطاعات: الجمعة والعيدان وعشر ذي الحجة وعرفة والصيام المستحب مع تذكيراتها\nقصص الأنبياء صوتيًا مع الخريطة والكرة الأرضية وصور أماكنها\nوصل: شغّل على التلفاز وتحكّم به من هاتفك",
+        "en": "Scholars' lessons: audio and video lessons with their transcripts and search\nLessons radio: a live station with programmes all day\nSeasons: Friday, the two Eids, the ten days of Dhul-Hijjah, Arafah and the sunnah fasts, with reminders\nThe prophets' stories in audio, with a map, a globe and photos of their places\nWasl: play on your TV and control it from your phone",
+        "fr": "Leçons des savants : leçons audio et vidéo avec transcription et recherche\nRadio des leçons : une station en direct avec des programmes toute la journée\nSaisons : le vendredi, les deux Aïds, les dix jours de Dhoul-Hijja, Arafat et les jeûnes surérogatoires, avec rappels\nLes histoires des prophètes en audio, avec carte, globe et photos des lieux\nWasl : écoutez sur la télévision et pilotez-la depuis votre téléphone"
+      }
+    },
+    {
+      "version": "1.30.0",
+      "notes": {
+        "ar": "مسبحة المجرّة: كواكب وأقمار ومذنّبات وسُدُم ونجوم كبيرة داخل الخرز\nمقترحات مبنية على ما تستمع إليه في الرئيسية، وكل بطاقة تذكر سببها\nتمرير أخفّ في كل الشاشات وشريط تنقّل يفتح بسلاسة\nالإذاعات مقسّمة إلى أقسام حسب نوعها\nالموسوعات في المكتبة: أمهات الكتب حسب الموضوع\nأرسل ملاحظتك من الإعدادات أو بهزّ الهاتف\nتغيير التلاوة يكمل من الآية نفسها\nدليل ألوان التجويد بأمثلة من كامل المصحف\nبطاقات المحتوى اليومي بحجم ثابت، وطريقة الحساب التلقائية تُظهر اسم الجهة",
+        "en": "Galaxy misbaha: planets, moons, comets, nebulae and big stars inside the beads\nHome suggestions built from what you listen to, each card saying why\nLighter scrolling on every screen and a tab bar that opens smoothly\nRadios sorted into sections by what they broadcast\nEncyclopedias in the Library: the classical books by topic\nSend a note from Settings or by shaking the phone\nChanging recitation carries on from the same ayah\nTajweed colour guide with examples from the whole Mushaf\nDaily cards of one fixed size, and the automatic prayer method shows its authority",
+        "fr": "Misbaha galaxie : planètes, lunes, comètes, nébuleuses et grandes étoiles dans les perles\nSuggestions de l’accueil tirées de vos écoutes, chaque carte dit pourquoi\nDéfilement plus léger sur tous les écrans et barre d’onglets qui s’ouvre en douceur\nRadios classées par sections selon ce qu’elles diffusent\nEncyclopédies dans la Bibliothèque : les livres classiques par thème\nEnvoyez une remarque depuis les Réglages ou en secouant le téléphone\nChanger de récitation reprend au même verset\nGuide des couleurs du tajwid avec des exemples de tout le Mushaf\nCartes du jour de taille fixe, et la méthode de calcul automatique indique son autorité"
+      }
+    },
+    {
+      "version": "1.29.0",
+      "notes": {
+        "ar": "أندرويد أوتو بواجهة جديدة: الرئيسية والسور والقرّاء والإذاعات، مع الصلاة القادمة وسورة الوقت\nفي السيارة: الآية السابقة والتالية، تكرار السورة، مؤقّت النوم، والآية بخط المصحف أوضح وتتبدّل مع صوت القارئ\nإشعارات السيارة تظهر كاملة\nنور يتبع عنوان الموقع الجديد تلقائياً",
+        "en": "A new Android Auto: Home, Surahs, Reciters and Radios, with the next prayer and the surah of the moment\nIn the car: previous/next ayah, repeat surah, sleep timer, and a sharper ayah in the Mushaf script that turns with the reciter's voice\nCar notifications now show in full\nNoor follows the website's new address by itself",
+        "fr": "Un nouvel Android Auto : Accueil, Sourates, Récitateurs et Radios, avec la prochaine prière et la sourate du moment\nEn voiture : verset précédent/suivant, répétition de la sourate, minuterie, et un verset plus net en écriture du Mushaf qui suit la voix du récitant\nLes notifications de la voiture s'affichent en entier\nNoor suit tout seul la nouvelle adresse du site"
+      }
+    },
+    {
+      "version": "1.28.0",
+      "notes": {
+        "ar": "المشغّل يتبع إصبعك عند فتحه وإغلاقه، بحركة أنعم وأسرع\nأزرار المشغّل تظهر صفاً بعد صف عند فتحه",
+        "en": "The player follows your finger as you open and close it, smoother and faster\nThe player's controls come in one row after another as it opens",
+        "fr": "Le lecteur suit votre doigt à l'ouverture et à la fermeture, plus fluide et plus rapide\nLes commandes du lecteur apparaissent rangée après rangée à l'ouverture"
+      }
+    },
+    {
+      "version": "1.27.1",
+      "notes": {
+        "ar": "إصلاح أرقام التاريخ بخط التحية العثماني، والأرقام تتبع اختيارك في الإعدادات",
+        "en": "Fixed the date's digits in the Uthmani greeting script; they now follow your Numerals setting",
+        "fr": "Chiffres de la date corrigés dans l'écriture uthmani ; ils suivent votre réglage des chiffres"
+      }
+    },
+    {
+      "version": "1.27.0",
+      "notes": {
+        "ar": "انتقالات أنعم بين الشاشات وفتح بطاقات الرئيسية بحركة سلسة\nتمرير أسلس في التطبيق كله وإصلاح صور بطاقات «استكشف»\nدرج «رُكني» بخط التحية وضبابية عند حافتيه ولسان بلون التطبيق\n«مقترحات لك» تمتد إلى حافتي الشاشة مع حركة عند وصول المقترحات\nالسبحة: إصلاح تداخل الحبات عند العدّ السريع، دوران أنعم، وأخفّ على الجهاز",
+        "en": "Smoother screen transitions, with Home cards opening into their section\nSmoother scrolling across the app, and Explore photos that always show\nThe «My corner» drawer in the greeting script, with blurred edges and a tab in the app's colour\n«For you» runs to the screen edges, with motion as suggestions arrive\nMisbaha: no more overlapping beads when counting fast, smoother spin, lighter on the phone",
+        "fr": "Transitions plus fluides entre les écrans, les cartes de l'accueil s'ouvrent sur leur section\nDéfilement plus fluide dans toute l'app, et les photos d'Explorer s'affichent toujours\nLe tiroir «Mon coin» dans l'écriture de la salutation, bords flous et onglet à la couleur de l'app\n«Pour vous» s'étend jusqu'aux bords de l'écran, avec une animation à l'arrivée des suggestions\nMisbaha : plus de grains superposés en comptant vite, rotation plus douce, plus légère pour le téléphone"
+      }
+    },
+    {
+      "version": "1.26.0",
+      "notes": {
+        "ar": "حركة جديدة لإطارات التلاوة على طريقة قناة المجد: تظهر الأجزاء تباعاً، ولمعان على الإطار والسورة، وذرات نور تتصاعد\nقوالب جديدة لتلاوات الفيديو ولمشاركة الآيات وخلفيات متحركة تصل من نور مباشرة دون تحديث التطبيق",
+        "en": "New al-Majd-style motion on the recitation frames: parts arrive in turn, light runs along the frame and the surah, motes of light drift up\nNew video recitation frames, share-ayah templates and moving backgrounds now arrive from Noor without an app update",
+        "fr": "Nouvelle animation des cadres de récitation façon al-Majd : les éléments arrivent tour à tour, la lumière parcourt le cadre et la sourate, des particules lumineuses montent\nLes nouveaux cadres de récitation vidéo, modèles de partage de versets et arrière-plans animés arrivent désormais de Noor sans mise à jour"
+      }
+    },
+    {
+      "version": "1.25.0",
+      "notes": {
+        "ar": "قوالب كلاسيكية جديدة للتلاوة بالفيديو على طراز قناة المجد: دائرة، موجة، رقّ، راية، بحركة هادئة\nعلامات نهاية الآية تُرسم دائمًا بخط المصحف الذي اخترته",
+        "en": "New classic video recitation templates after al-Majd's frames: circle, wave, parchment and banner, gently animated\nAyah-end markers are always drawn in the Mushaf font you chose",
+        "fr": "Nouveaux modèles classiques pour la récitation vidéo, d'après les cadres d'al-Majd : cercle, vague, parchemin et bannière, animés en douceur\nLes marqueurs de fin de verset sont toujours dessinés dans la police du Mushaf choisie"
+      }
+    },
+    {
+      "version": "1.24.0",
+      "notes": {
+        "ar": "مختارات المجد: تلاوات قناة المجد المختارة بالفيديو، مع «استمع في نور» لتسجيل القارئ نفسه\nقناة التلاوات صارت 56 سورة بأصوات 43 قارئًا\nالآيات المتشابهة مع ضبط يفرّق بين مواضعها (موسوعة قرآنبيديا)",
+        "en": "Al-Majd selections: al-Majd channel's chosen recitations on video, with «Listen in Noor» for the reciter's own recording\nThe recitations channel now has 56 surahs read by 43 reciters\nSimilar ayahs now come with a note telling their places apart (Quranpedia)",
+        "fr": "Sélections d'al-Majd : les récitations choisies de la chaîne al-Majd en vidéo, avec « Écouter dans Noor » pour l'enregistrement du récitant\nLa chaîne des récitations compte désormais 56 sourates lues par 43 récitants\nLes versets semblables ont désormais une note pour distinguer leurs passages (Quranpedia)"
+      }
+    },
+    {
+      "version": "1.23.0",
+      "notes": {
+        "ar": "قناة «تلاوات مختارة»: ٣٠ سورة كاملة بأصوات قرّاء مختارين تتتابع تلقائياً\nتدبّر: مقاطع قصيرة مع مشاركة الآية كبطاقة أو فيديو\nآيات مشابهة تظهر عند الضغط على الآية في المصحف\nالبحث الصوتي في المصحف والبحث\nتقليب صفحات المصحف أفقياً أو عمودياً\nألوان التجويد على صفحة المصحف المطبوعة مع خيار إيقافها\nتكبير حجم الخط بإصبعين داخل الصفحة\nالمساجد القريبة من خرائط جوجل تظهر على الخريطة، واقتراح مسجد في طريقك على أندرويد أوتو\nأزرار زجاجية على الخرائط وقائمة شريط التبويب أخف، وخرز المسبحة أنعم",
+        "en": "\"Selected recitations\" channel: 30 whole surahs read by chosen reciters, one after another\nTadabbur: short clips, with the ayah shared as a card or a video\nSimilar ayahs when you tap an ayah in the Mushaf\nVoice search in the Mushaf and in every search\nTurn the Mushaf pages sideways or up and down\nTajweed colours on the printed Mushaf page, with a switch to turn them off\nPinch to make the text bigger inside the page\nNearby mosques from Google Maps now drawn on the map, and a mosque on your way in Android Auto\nGlass buttons on the maps, a lighter tab bar menu and a smoother misbaha",
+        "fr": "Chaîne « Récitations choisies » : 30 sourates entières par des récitateurs choisis, l'une après l'autre\nTadabbur : de courts extraits, avec le verset partagé en carte ou en vidéo\nVersets similaires en touchant un verset dans le Mushaf\nRecherche vocale dans le Mushaf et partout\nTourner les pages du Mushaf de côté ou de haut en bas\nCouleurs du tajwid sur la page imprimée du Mushaf, désactivables\nPincer pour agrandir le texte dans la page\nMosquées proches de Google Maps sur la carte, et une mosquée sur votre route dans Android Auto\nBoutons en verre sur les cartes, menu de la barre plus léger et misbaha plus fluide"
+      }
+    },
+    {
+      "version": "1.22.0",
+      "notes": {
+        "ar": "الحفظ: التسميع بالصوت، المكرر، خطة الحفظ، المراجعة والمتشابهات وتقدمك\nمسبحة خشب الزيتون الجديدة بحركة حقيقية للخرز\nألوان التجويد في المصحف\nرواة متعددون لقصص الأنبياء\nمشاهد طبيعية جديدة في التلاوة المرئية والواحة\nتنبيه الإقامة، مقترحات لك، مهام أسبوعية، وتكبير الصفحة بإصبعين\nالمساجد القريبة أكثر اكتمالاً",
+        "en": "Hifz: recite by voice, repeater, memorisation plan, review, similar ayahs and your progress\nNew olive-wood misbaha with real bead physics\nTajweed colours in the Mushaf\nSeveral narrators for the prophets' stories\nNew nature scenes in the video recitation and the Oasis\nIqama alert, suggestions for you, weekly tasks, pinch to zoom\nMore complete nearby mosques",
+        "fr": "Hifz : récitation à voix haute, répétiteur, plan de mémorisation, révision, versets similaires et progrès\nNouveau misbaha en bois d'olivier avec une vraie physique des perles\nCouleurs du tajwid dans le Mushaf\nPlusieurs narrateurs pour les histoires des prophètes\nNouvelles scènes de nature dans la récitation vidéo et l'Oasis\nAlerte de l'iqama, suggestions pour vous, tâches hebdomadaires, zoom à deux doigts\nMosquées proches plus complètes"
+      }
+    },
+    {
+      "version": "1.21.0",
+      "notes": {
+        "ar": "سماء جديدة لكل وقت صلاة خلف بطاقة الصلاة القادمة وشاشة الأذان\nواجهة جديدة للصفحة الرئيسية على التلفاز: مواقيت الصلاة بجانب الأقسام\nعلى التلفاز: بطاقات صلبة بزوايا ناعمة، وخطك المختار في الرئيسية والعناوين\nعلى التلفاز: التلاوة الافتراضية ووضع رمضان والاستخدام بدون إنترنت\nدليل القبلة فوق البوصلة، وقائمة التلاوة في الاستماع السريع\nتبدأ السورة من البسملة إذا لم تستمع منها إلا قليلًا",
+        "en": "A new sky for each prayer time behind the next-prayer card and the adhan screen\nA new TV Home: prayer times beside the sections\nOn TV: solid cards with smooth corners, and your chosen script on Home and titles\nOn TV: default tilawah, Ramadan mode and offline use\nQibla guide above the dial, and the recitation menu in Quick play\nA surah you barely started now begins again from the basmala",
+        "fr": "Un nouveau ciel pour chaque prière derrière la carte de la prochaine prière et l'écran de l'adhan\nUn nouvel accueil sur la TV : les horaires de prière à côté des rubriques\nSur la TV : cartes pleines aux coins doux, et votre écriture sur l'accueil et les titres\nSur la TV : tilawa par défaut, mode Ramadan et utilisation hors ligne\nGuide de la qibla au-dessus du cadran, et menu de récitation dans l'écoute rapide\nUne sourate à peine commencée reprend depuis la basmala"
+      }
+    }
+  ],
+  "apks": {
+    "universal": {
+      "url": "https://github.com/lamzoudiayoub/noor-releases/releases/download/v1.35.0/noor-1.35.0.apk",
+      "size": 58848858,
+      "sha256": "08fee56ece57ee0310ad4cbeb4c29d3e68136a51e365d6a1cf17c744f9a83a21"
+    },
+    "arm64-v8a": {
+      "url": "https://github.com/lamzoudiayoub/noor-releases/releases/download/v1.35.0/noor-1.35.0.apk",
+      "size": 58848858,
+      "sha256": "08fee56ece57ee0310ad4cbeb4c29d3e68136a51e365d6a1cf17c744f9a83a21"
+    },
+    "armeabi-v7a": {
+      "url": "https://github.com/lamzoudiayoub/noor-releases/releases/download/v1.35.0/noor-1.35.0.apk",
+      "size": 58848858,
+      "sha256": "08fee56ece57ee0310ad4cbeb4c29d3e68136a51e365d6a1cf17c744f9a83a21"
+    }
+  }
+}
